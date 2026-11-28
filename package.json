@@ -1,0 +1,29 @@
+{
+  "name":"kobo-digital-codes",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"dev":"next dev","build":"next build","start":"next start","test":"vitest run","db:init":"tsx scripts/init-db.ts","wallet:address":"tsx scripts/wallet.ts"},
+  "dependencies":{
+    "@solana/spl-token":"^0.4.14",
+    "@solana/web3.js":"^1.98.4",
+    "bs58":"^6.0.0",
+    "@x402/core":"2.32.0",
+    "@x402/fetch":"2.32.0",
+    "@x402/next":"2.32.0",
+    "@x402/svm":"2.32.0",
+    "dotenv":"^17.2.3",
+    "next":"^16.4.6",
+    "react":"^19.2.0",
+    "react-dom":"^19.2.0",
+    "zod":"^4.1.12"
+  },
+  "devDependencies":{
+    "@types/node":"^24.10.0",
+    "@types/react":"^19.1.16",
+    "@types/react-dom":"^19.1.9",
+    "tsx":"^4.20.6",
+    "typescript":"^5.9.3",
+    "vitest":"^3.2.4"
+  }
+}
+

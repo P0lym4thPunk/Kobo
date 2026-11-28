@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+!.env.example
+!.env.agent.example
+.secrets/
+secrets/
+.data/
+data/*.sqlite
+data/*.sqlite-*
+*.log
