@@ -6,6 +6,10 @@ Ada walks to Musa's kiosk and hands him naira. Musa's client calls Kobo, gets a 
 
 Working today: one confirmed devnet payment 2JDxgaZp6drb83dKC1k1iqvYRUWLr5aQMYc16v4dFkbo5gFiRPXmHrhcME8U9DjKTRj2avoVTdwgcVwAkB1MBk63 returned SAMPLE-WAEC-001-4821, and replaying that signature was rejected with 409.
 
+![Kobo dashboard overview](docs/dashboard-1.png)
+
+![Kobo dashboard activity](docs/dashboard-2.png)
+
 Not built yet: sample codes instead of a supplier, direct on-chain verification instead of an x402 facilitator, devnet only, local SQLite instead of a hosted database. Demo video: <your link>
 
 ## What this MVP includes
@@ -61,11 +65,10 @@ All routes except the public catalog require `Authorization: Bearer <AGENT_API_K
 - `npm run build` checks the Next.js app.
 - The same signature later delivered code SAMPLE-WAEC-001-4821 once the verifier was fixed, and replaying it was rejected with 409.
 - The current shared devnet RPC can be rate-limited. Configure a Helius or QuickNode devnet endpoint before a recorded demo.
-- GitHub is not connected from this folder yet. Before creating a repository, inspect `git status`; secret and local database ignore rules are prepared below. Do not push secrets or wallet files.
 
 ## Ignore rules
 
-`.env*` except example templates, `.secrets/`, `secrets/`, `node_modules/`, `.data/`, and local SQLite database files are ignored.
+`.env*` except example templates, `.secrets/`, `secrets/`, `node_modules/`, `data/*.sqlite`, and `data/*.sqlite-*` are ignored.
 ## RPC settings
 
 `SOLANA_RPC_URL` is read from `.env`; the default is the shared Solana devnet RPC (`https://api.devnet.solana.com`). Change that environment value to switch providers without editing code. Each Solana RPC request gets one retry after a 500 ms delay if the first request throws.
