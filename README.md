@@ -10,7 +10,7 @@ Working today: one confirmed devnet payment 2JDxgaZp6drb83dKC1k1iqvYRUWLr5aQMYc1
 
 ![Kobo dashboard activity](docs/dashboard-2.png)
 
-Not built yet: sample codes instead of a supplier, direct on-chain verification instead of an x402 facilitator, devnet only, local SQLite instead of a hosted database. Demo video: <your link>
+Not built yet: sample codes instead of a supplier, direct on-chain verification instead of an x402 facilitator, devnet only, local SQLite instead of a hosted database. Demo video: https://youtu.be/jz0tzoyN6Qg
 
 ## What this MVP includes
 
